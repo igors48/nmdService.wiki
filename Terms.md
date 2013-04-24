@@ -1,4 +1,3 @@
-
 ### Incoming feed
 RSS or Atom feed from some site
 ### Outcoming feed
