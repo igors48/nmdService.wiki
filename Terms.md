@@ -6,3 +6,9 @@ Feed that contains all updates of **incoming feed**
 Somebody who can login using Google Account
 ### Incoming feed update
 Process that reads **incoming feed** and modifies **outcoming feed** with received updates, if any
+### Feed updater
+Scheduled process that performs **incoming feed update** for each registered **incoming feed**
+### User interface
+Web interface for user operations
+### Admin interface
+Web interface for admin operations
