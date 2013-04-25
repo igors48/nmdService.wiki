@@ -5,7 +5,9 @@ Feed that contains all updates of **incoming feed**
 ### Outcoming feed item
 Item of **outcoming feed**
 ### User
-Somebody who can login using Google Account
+Somebody who can login using Google Account, and have access to **user interface**
+### Admin
+Somebody who can login using Google Account, and have access to **admin interface**
 ### Incoming feed update
 Process that reads **incoming feed** and modifies **outcoming feed** with received updates, if any
 ### Feed updater
