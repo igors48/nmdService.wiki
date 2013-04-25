@@ -2,6 +2,8 @@
 RSS or Atom feed from some site
 ### Outcoming feed
 Feed that contains all updates of **incoming feed**
+### Outcoming feed item
+Item of **outcoming feed**
 ### User
 Somebody who can login using Google Account
 ### Incoming feed update
