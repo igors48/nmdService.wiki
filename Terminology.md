@@ -19,6 +19,10 @@ Item parsed from **incoming feed**, stored in **feed items repository** and used
 ### Feed items repository
 Repository for store **feed items**  
 
+* `loadFeedItems(feedKey)`
+* `deleteFeedItems(feedItemIds)`
+* `storeFeedItems(feedKey)`
+
 ### Feed items service
 
 * `getFeedItems(feedKey)`
