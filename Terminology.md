@@ -2,11 +2,13 @@
 ### Incoming feed
 RSS or Atom feed from some site
 ### Outcoming feed
-Feed that was generated from all **feed items** received from **incoming feed**
+Feed that was generated from all **feed items** stored in **feed items repository** for given **incoming feed**
 ### Feed item
-Item parsed from **incoming feed**, persisted in DB and used to create **outcoming feed**
+Item parsed from **incoming feed**, stored in **feed items repository** and used to create **outcoming feed**
+### Feed items repository
+Repository for store **feed items**
 ### Incoming feed update
-Process that reads **incoming feed** and merged new **feed items** with **feed items** exists in DB
+Process that reads **incoming feed** and merged new **feed items** with **feed items** that stored already in **feed items repository**
 ### Incoming feed update task
 Set of parameters that need for **incoming feed update** and some statistical information
 ### Incoming feed update task repository
