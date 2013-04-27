@@ -1,7 +1,7 @@
 ## Collecting
 ### Incoming feed
 RSS or Atom feed from some site
-`title`
+Contains `title`
 `link`
 `description`
 ### Outcoming feed
