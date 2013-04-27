@@ -20,9 +20,12 @@ Item parsed from **incoming feed**, stored in **feed items repository** and used
 
 ### Feed items repository
 Repository for store **feed items**  
-Service
-`getFeedItems(feedKey)`
-`truncate(feedKey, maxItems)`
+
+### Feed items service
+
+* `getFeedItems(feedKey)`
+* `truncate(feedKey, maxItems)`
+
 ### Incoming feed update
 Process that reads **incoming feed** and merged new **feed items** with **feed items** that stored already in **feed items repository**
 ### Incoming feed update task
