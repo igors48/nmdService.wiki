@@ -9,8 +9,10 @@ Item parsed from **incoming feed**, persisted in DB and used to create **outcomi
 Process that reads **incoming feed** and merged new **feed items** with **feed items** exists in DB
 ### Incoming feed update task
 Set of parameters that need for **incoming feed update** and some statistical information
+### Incoming feed update task repository
+### Incoming feed update task scheduler
 ### Feed updater
-Scheduled process that performs **incoming feed update** for each registered **incoming feed task**
+Scheduled process that performs **incoming feed update** for **incoming feed task** received from **incoming feed update scheduler**
 ## Interfaces
 ### User interface
 Web interface for **user** operations
