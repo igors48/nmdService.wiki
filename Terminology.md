@@ -10,6 +10,11 @@ RSS or Atom feed from some site
 Feed that was generated from all **feed items** stored in **feed items repository** for given **incoming feed**
 ### Feed item
 Item parsed from **incoming feed**, stored in **feed items repository** and used to create **outcoming feed**
+
+1. title
+2. link
+3. description
+
 ### Feed items repository
 Repository for store **feed items**
 ### Incoming feed update
