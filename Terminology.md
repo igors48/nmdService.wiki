@@ -6,14 +6,17 @@ RSS or Atom feed from some site
 Feed that was generated from all **feed items** stored in **feed items repository** for given **incoming feed**
 ### Feed item
 Item parsed from **incoming feed**, stored in **feed items repository** and used to create **outcoming feed**  
-`key``title``link``description`
+`key``feedKey``title``link``description`
 ### Feed items repository
-Repository for store **feed items**
+Repository for store **feed items**  
+Service
+`getFeedItems(feedKey)`
+`truncate(feedKey, maxItems)`
 ### Incoming feed update
 Process that reads **incoming feed** and merged new **feed items** with **feed items** that stored already in **feed items repository**
 ### Incoming feed update task
 Set of parameters that need for **incoming feed update** and some additional information  
-`key``incoming_feed_key`
+`key``incomingFeedKey`
 ### Incoming feed update task repository
 Repository for store **incoming feed update tasks**
 ### Incoming feed update task scheduler
