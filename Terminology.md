@@ -12,7 +12,8 @@ Repository for store **feed items**
 ### Incoming feed update
 Process that reads **incoming feed** and merged new **feed items** with **feed items** that stored already in **feed items repository**
 ### Incoming feed update task
-Set of parameters that need for **incoming feed update** and some additional information
+Set of parameters that need for **incoming feed update** and some additional information  
+`incoming_feed_id`
 ### Incoming feed update task repository
 Repository for store **incoming feed update tasks**
 ### Incoming feed update task scheduler
