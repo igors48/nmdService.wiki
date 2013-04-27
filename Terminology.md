@@ -22,8 +22,10 @@ Web interface for **user** operations
 Web interface for **admin** operations
 ### RSS output interface
 Returns **outcoming feed** serialized into RSS Feed format 
-## Persons
+## Actors
 ### User
 Somebody who can login using Google Account, and have access to **user interface**
 ### Admin
 Somebody who can login using Google Account, and have access to **admin interface**
+### Client
+Somebody who use **RSS output interface** for receive RSS feeds
