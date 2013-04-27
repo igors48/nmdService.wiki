@@ -1,16 +1,12 @@
 ## Collecting
 ### Incoming feed
-RSS or Atom feed from some site
-Contains `title`
-`link`
-`description`
+RSS or Atom feed from some site  
+`title``link``description`
 ### Outcoming feed
 Feed that was generated from all **feed items** stored in **feed items repository** for given **incoming feed**
 ### Feed item
-Item parsed from **incoming feed**, stored in **feed items repository** and used to create **outcoming feed**
-`title`
-`link`
-`description`
+Item parsed from **incoming feed**, stored in **feed items repository** and used to create **outcoming feed**  
+`title``link``description`
 ### Feed items repository
 Repository for store **feed items**
 ### Incoming feed update
