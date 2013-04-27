@@ -8,7 +8,7 @@ Item parsed from **incoming feed**, persisted in DB and used to create **outcomi
 ### Incoming feed update
 Process that reads **incoming feed** and merged new **feed items** with **feed items** exists in DB
 ### Incoming feed update task
-Holds set of parameters that need for **incoming feed update**
+Set of parameters that need for **incoming feed update** and some statistical information
 ### Feed updater
 Scheduled process that performs **incoming feed update** for each registered **incoming feed task**
 ## Interfaces
