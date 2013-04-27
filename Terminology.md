@@ -25,8 +25,8 @@ Repository for store **feed items**
 
 ### Feed items service
 
-* `getFeedItems(feedKey)`
-* `truncate(feedKey, maxItems)`
+* `loadFeedItems(feedKey)`
+* `updateFeedItems(deletedFeedItemKeys, feedItems)`
 
 ### Incoming feed update
 Process that reads **incoming feed** and merged new **feed items** with **feed items** that stored already in **feed items repository**  
