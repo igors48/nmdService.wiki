@@ -31,6 +31,7 @@ Set of parameters that need for **incoming feed update** and some additional inf
 
 * `key`
 * `incomingFeedKey`
+
 ### Incoming feed update task repository
 Repository for store **incoming feed update tasks**
 ### Incoming feed update task scheduler
