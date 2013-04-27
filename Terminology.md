@@ -1,5 +1,5 @@
 ## Collecting
-### Incoming feed
+### Feed
 RSS or Atom feed from some site
   
 * `key`
@@ -8,7 +8,7 @@ RSS or Atom feed from some site
 * `description`
 
 ### Feed item
-Item parsed from **incoming feed**, stored in **feed items repository** and used to create **outcoming feed**  
+Item parsed from **feed**, stored in **feed items repository** and used to create **outcoming feed**  
 
 * `key`
 * `feedKey`
@@ -28,32 +28,32 @@ Repository for store **feed items**
 * `loadFeedItems(feedKey)`
 * `updateFeedItems(deletedFeedItemKeys, feedItems)`
 
-### Incoming feed update
-Process that reads **incoming feed** and merged new **feed items** with **feed items** that stored already in **feed items repository**  
+### Feed update
+Process that reads **feed** and merged new **feed items** with **feed items** that stored already in **feed items repository**  
 **Note** _It is better to know maximum count of items per feed while merging rather while storing_
-### Incoming feed update task
-Set of parameters that need for **incoming feed update** and some additional information  
+### Feed update task
+Set of parameters that need for **feed update** and some additional information  
 
 * `key`
-* `incomingFeedKey`
+* `feedKey`
 
-### Incoming feed update task repository
-Repository for store **incoming feed update tasks**
-### Incoming feed update task scheduler
-Scheduler that determine current **incoming feed update task**
-### Incoming feed update task scheduler context
-Set of **incoming feed update task scheduler** parameters stored between its launches
-### Incoming feed update task scheduler context repository
-Repository for store **incoming feed update task scheduler context**
+### Feed update task repository
+Repository for store **feed update tasks**
+### Feed update task scheduler
+Scheduler that determine current **feed update task**
+### Feed update task scheduler context
+Set of **feed update task scheduler** parameters stored between its launches
+### Feed update task scheduler context repository
+Repository for store **feed update task scheduler context**
 ### Feed updater
-Scheduled process that performs **incoming feed update** for **incoming feed task** received from **incoming feed update scheduler**
+Scheduled process that performs **feed update** for **feed update task** received from **feed update scheduler**
 ## Interfaces
 ### User interface
 Web interface for **user** operations
 ### Admin interface
 Web interface for **admin** operations
 ### Outcoming feed
-Feed that was generated from all **feed items** stored in **feed items repository** for given **incoming feed**
+Feed that was generated from all **feed items** stored in **feed items repository** for given **feed**
 ### RSS output interface
 Returns **outcoming feed** serialized into RSS Feed format 
 ## Actors
