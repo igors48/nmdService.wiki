@@ -12,6 +12,7 @@ Process that reads **incoming feed** and merged new **feed items** with **feed i
 ### Incoming feed update task
 Set of parameters that need for **incoming feed update** and some statistical information
 ### Incoming feed update task repository
+Repository for store **incoming feed update tasks**
 ### Incoming feed update task scheduler
 ### Feed updater
 Scheduled process that performs **incoming feed update** for **incoming feed task** received from **incoming feed update scheduler**
