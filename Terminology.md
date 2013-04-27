@@ -1,9 +1,9 @@
 ### Incoming feed
 RSS or Atom feed from some site
 ### Outcoming feed
-Feed that contains all updates of **incoming feed**
-### Outcoming feed item
-Item of **outcoming feed**
+Feed that was generated from all **feed items** received from **incoming feed**
+### Feed item
+Item parsed from **incoming feed**, persisted in DB and used to create **outcoming feed**
 ### User
 Somebody who can login using Google Account, and have access to **user interface**
 ### Admin
