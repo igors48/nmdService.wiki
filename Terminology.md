@@ -7,8 +7,6 @@ RSS or Atom feed from some site
 * `link` 
 * `description`
 
-### Outcoming feed
-Feed that was generated from all **feed items** stored in **feed items repository** for given **incoming feed**
 ### Feed item
 Item parsed from **incoming feed**, stored in **feed items repository** and used to create **outcoming feed**  
 
@@ -46,6 +44,8 @@ Scheduled process that performs **incoming feed update** for **incoming feed tas
 Web interface for **user** operations
 ### Admin interface
 Web interface for **admin** operations
+### Outcoming feed
+Feed that was generated from all **feed items** stored in **feed items repository** for given **incoming feed**
 ### RSS output interface
 Returns **outcoming feed** serialized into RSS Feed format 
 ## Actors
