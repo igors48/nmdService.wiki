@@ -17,6 +17,8 @@ Repository for store **incoming feed update tasks**
 Scheduler that determine current **incoming feed update task**
 ### Incoming feed update task scheduler context
 Set of **incoming feed update task scheduler** parameters stored between its launches
+### Incoming feed update task scheduler context repository
+Repository for store **incoming feed update task scheduler context**
 ### Feed updater
 Scheduled process that performs **incoming feed update** for **incoming feed task** received from **incoming feed update scheduler**
 ## Interfaces
