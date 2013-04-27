@@ -29,7 +29,8 @@ Repository for store **feed items**
 * `truncate(feedKey, maxItems)`
 
 ### Incoming feed update
-Process that reads **incoming feed** and merged new **feed items** with **feed items** that stored already in **feed items repository**
+Process that reads **incoming feed** and merged new **feed items** with **feed items** that stored already in **feed items repository**  
+**Note** _It is better to know maximum count of items per feed while merging rather while storing_
 ### Incoming feed update task
 Set of parameters that need for **incoming feed update** and some additional information  
 
