@@ -57,6 +57,8 @@ Feed that was generated from all **feed items** stored in **feed items repositor
 ### RSS output interface
 Returns **outcoming feed** serialized into RSS Feed format 
 ## Actors
+### Bot
+Background process that periodically starts **feed updater** and provides **RSS output interface**
 ### User
 Somebody who can login using Google Account, and have access to **user interface**
 ### Admin
