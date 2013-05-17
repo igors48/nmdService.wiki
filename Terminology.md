@@ -2,6 +2,8 @@
 ### Feed
 RSS or Atom feed from some site
   
+### Feed header
+Header conya
 * `key`
 * `title`
 * `link` 
@@ -10,8 +12,6 @@ RSS or Atom feed from some site
 ### Feed item
 Item parsed from **feed**, stored in **feed items repository** and used to create **outcoming feed**  
 
-* `key`
-* `feedKey`
 * `title`
 * `link`
 * `description`
@@ -19,24 +19,13 @@ Item parsed from **feed**, stored in **feed items repository** and used to creat
 ### Feed items repository
 Repository for store **feed items**  
 
-* `loadFeedItems(feedKey)`
-* `deleteFeedItems(feedItemIds)`
-* `storeFeedItems(feedKey)`
-
 ### Feed items service
-
-* `loadFeedItems(feedKey)`
-* `updateFeedItems(deletedFeedItemKeys, feedItems)`
 
 ### Feed update
 Process that reads **feed** and merged new **feed items** with **feed items** that stored already in **feed items repository**  
 **Note** _It is better to know maximum count of items per feed while merging rather while storing_
 ### Feed update task
 Set of parameters that need for **feed update** and some additional information  
-
-* `key`
-* `feedKey`
-
 ### Feed update task repository
 Repository for store **feed update tasks**
 ### Feed update task scheduler
