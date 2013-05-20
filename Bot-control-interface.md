@@ -2,12 +2,12 @@
 * Generate output feed 
 
 ### Administrative interface 
-* Subscribe to feed 
-* Unsubscribe from feed 
-* Enable feed
-* Disable feed
-* Generate report 
-* Reset feeds 
+* Add feed 
+* Remove feed 
+* Enable feed updates
+* Disable feed uodates
+* Generate feed report 
+* Reset feed 
 * Restart
 * Reboot
 * Pause
