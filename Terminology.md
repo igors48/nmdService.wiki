@@ -3,7 +3,7 @@
 RSS or Atom feed from some site
   
 ### Feed header
-Header conya
+Header contains main feed information
 * `key`
 * `title`
 * `link` 
