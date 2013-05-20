@@ -36,13 +36,14 @@ Set of **feed update task scheduler** parameters stored between its launches
 Repository for store **feed update task scheduler context**
 ### Feed updater
 Scheduled process that performs **feed update** for **feed update task** received from **feed update scheduler**
+### Outcoming feed
+Feed that was generated from all **feed items** stored in **feed items repository** for given **feed**
+
 ## Interfaces
 ### User interface
 Web interface for **user** operations
 ### Admin interface
 Web interface for **admin** operations
-### Outcoming feed
-Feed that was generated from all **feed items** stored in **feed items repository** for given **feed**
 ### RSS output interface
 Returns **outcoming feed** serialized into RSS Feed format 
 ## Actors
