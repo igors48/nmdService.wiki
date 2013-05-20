@@ -5,7 +5,7 @@
 * Add feed 
 * Remove feed 
 * Enable feed updates
-* Disable feed uodates
+* Disable feed updates
 * Generate feed report 
 * Reset feed 
 * Restart
